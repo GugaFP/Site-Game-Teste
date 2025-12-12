@@ -1,0 +1,78 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body{
+  background:#000;
+  color:#fff;
+  font-family: Arial, Helvetica, sans-serif;
+  min-height:100vh;
+}
+
+.top-strip{
+  height: 90px;
+  padding: 18px 28px;
+  display:flex;
+  align-items:flex-start;
+  justify-content:flex-start;
+  background-image: url("img/filmstrip.png");
+  background-repeat: repeat-x;
+  background-size: contain;
+}
+
+.back-btn{
+  color:#fff;
+  text-decoration:none;
+  font-weight:600;
+  letter-spacing: .08em;
+  font-size: 14px;
+  opacity: .9;
+}
+
+.back-btn:hover{ opacity: .75; }
+
+.movie-layout{
+  padding: 28px;
+  display:grid;
+  grid-template-columns: 340px 1fr;
+  gap: 48px;
+  align-items:flex-start;
+}
+
+.poster-area img{
+  width:100%;
+  max-width: 340px;
+  background:#111;
+}
+
+.info-area{
+  max-width: 980px;
+  padding-top: 10px;
+}
+
+.block{
+  margin-bottom: 34px;
+}
+
+.block h3{
+  font-size: 18px;
+  letter-spacing: .08em;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.block p{
+  font-size: 16px;
+  line-height: 1.55;
+  letter-spacing: .04em;
+  white-space: pre-line;
+}
+
+u{ text-underline-offset: 4px; }
+
+@media (max-width: 900px){
+  .movie-layout{
+    grid-template-columns: 1fr;
+  }
+  .poster-area img{
+    max-width: 280px;
+  }
+}

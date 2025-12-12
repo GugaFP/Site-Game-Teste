@@ -1,0 +1,109 @@
+/* ---------- reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000000;
+  color: #ffffff;
+  font-family: "Montserrat", sans-serif;
+  min-height: 100vh;
+  padding-bottom: 60px;
+}
+
+/* ---------- topo (barra de busca + A-Z) ---------- */
+
+.top-bar {
+  width: 100%;
+  padding: 25px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-image: url('../img/FundoCssTela3.png');
+  background-repeat: repeat-x;
+  background-size: contain;
+}
+
+/* Busca */
+.search-wrapper {
+  position: relative;
+}
+
+.search-wrapper input {
+  width: 280px;
+  padding: 10px 40px 10px 15px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+.search-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.7;
+}
+
+/* Botão A-Z */
+.sort-btn {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.4rem;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+/* ---------- grid de filmes ---------- */
+
+.movies-grid {
+  width: 100%;
+  padding: 20px 40px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px 20px;
+}
+
+.movie-card {
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-6px);
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.movie-card p {
+  margin-top: 8px;
+  color: #dcdcdc;
+  font-size: 0.9rem;
+}
+
+/* ---------- responsivo ---------- */
+@media (max-width: 1200px) {
+  .movies-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+  .movies-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .movies-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
